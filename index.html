@@ -1,0 +1,837 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>金丝阁验证lfqm信息论坛 - 资讯聚合与经验交流 | 金丝阁</title>
+<meta name="description" content="金丝阁验证lfqm信息论坛是聚焦信息核验与交流经验分享的中文社区，金丝阁提供资讯聚合、验证要点梳理与讨论板块，帮助用户理性查阅与交流。">
+<meta name="keywords" content="金丝阁验证lfqm信息论坛,金丝阁,验证信息,信息论坛,资讯聚合,交流社区">
+<link rel="canonical" href="https://www.jinsige-lfqm.example/">
+<meta property="og:title" content="金丝阁验证lfqm信息论坛 - 资讯聚合与经验交流">
+<meta property="og:description" content="聚焦信息核验与交流经验分享的中文社区，金丝阁提供资讯聚合与讨论板块。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#215e7c;
+  --brand-2:#3a8ba8;
+  --brand-deep:#143a4d;
+  --accent:#c9772f;
+  --accent-soft:#f4e4d2;
+  --ink:#1d2733;
+  --ink-2:#465767;
+  --line:#dbe4ea;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(20,58,77,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+.container{width:92%;max-width:1180px;margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:1rem;top:1rem;}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,250,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.15rem;color:var(--brand-deep);}
+.brand:hover{text-decoration:none;color:var(--brand);}
+.brand-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-deep));
+  color:#fff;display:grid;place-items:center;font-size:.8rem;letter-spacing:.02em;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--brand-deep);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;}
+.main-nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.25rem;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);font-weight:500;
+}
+.main-nav a:hover,.main-nav a:focus{background:#e6eff4;color:var(--brand-deep);text-decoration:none;}
+.main-nav a:focus-visible{outline:3px solid var(--brand-2);outline-offset:1px;}
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#1c5069 0%,#215e7c 45%,#2c7a99 100%);
+  color:#eaf4f8;padding:3.2rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-90px;bottom:-120px;width:340px;height:340px;
+  border-radius:50%;background:rgba(201,119,47,.22);
+}
+.hero-grid{display:grid;grid-template-columns:1.35fr .9fr;gap:2.2rem;align-items:center;position:relative;z-index:1;}
+.hero h1{margin:0 0 1rem;font-size:clamp(1.7rem,4.2vw,2.6rem);line-height:1.3;color:#fff;letter-spacing:.01em;}
+.hero p.lead{margin:0 0 1.4rem;font-size:1.02rem;color:#d4e6ee;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-block;padding:.68rem 1.3rem;border-radius:10px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .16s ease,background .16s ease,box-shadow .16s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#b0651f;color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px rgba(201,119,47,.32);}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;text-decoration:none;}
+.btn:focus-visible{outline:3px solid #ffe2c4;outline-offset:2px;}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap;}
+.hero-stats .num{display:block;font-size:1.5rem;font-weight:700;color:#fff;}
+.hero-stats .lab{font-size:.82rem;color:#bcd7e2;}
+.hero-card{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.24);
+  border-radius:var(--radius);padding:1.3rem;backdrop-filter:blur(4px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:#fff;}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.6rem;font-size:.9rem;color:#d9eaf1;}
+.hero-card li{display:flex;gap:.55rem;align-items:flex-start;}
+.hero-card li::before{content:"◆";color:var(--accent);font-size:.7rem;line-height:1.9;}
+/* sections generic */
+section{padding:3rem 0;}
+.section-head{max-width:44em;margin-bottom:1.6rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.14em;font-weight:700;
+  color:var(--accent);background:var(--accent-soft);padding:.2rem .7rem;border-radius:999px;margin-bottom:.6rem;
+}
+h2{font-size:clamp(1.3rem,2.6vw,1.75rem);line-height:1.35;margin:0 0 .6rem;color:var(--brand-deep);}
+h3{font-size:1.08rem;margin:0 0 .45rem;color:var(--brand-deep);}
+p{margin:0 0 .9rem;color:var(--ink-2);}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+/* cards grid */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease;
+}
+.card:hover{transform:translateY(-4px);border-color:#b9d0dc;box-shadow:0 12px 30px rgba(20,58,77,.12);}
+.card:focus-within{border-color:var(--brand-2);}
+.card .tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand);
+  background:#e7f1f6;border-radius:999px;padding:.16rem .62rem;margin-bottom:.6rem;
+}
+.card p{font-size:.94rem;margin-bottom:.6rem;}
+.card .meta{font-size:.8rem;color:#7a8b98;}
+.figure-img{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#e9f1f5;}
+.figure-img img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+/* feature list */
+.feature-list{display:grid;gap:.8rem;padding:0;margin:0;list-style:none;}
+.feature-list li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;
+  display:flex;gap:.7rem;align-items:flex-start;font-size:.94rem;color:var(--ink-2);
+}
+.feature-list b{color:var(--brand-deep);}
+.dot{flex:0 0 10px;width:10px;height:10px;border-radius:50%;background:var(--brand-2);margin-top:.5rem;}
+/* search & filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.3rem;}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.35rem .6rem;flex:1 1 260px;max-width:380px;
+}
+.search-box input{
+  border:none;outline:none;flex:1;font-size:.94rem;padding:.3rem .2rem;background:transparent;color:var(--ink);
+}
+.search-box:focus-within{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(58,139,168,.18);}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .85rem;
+  font-size:.85rem;color:var(--ink-2);cursor:pointer;transition:all .15s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-deep);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.chip:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;}
+.no-result{display:none;padding:1rem 1.1rem;border:1px dashed #b9d0dc;border-radius:12px;color:var(--ink-2);background:#f0f7fa;font-size:.92rem;}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f0f7fa;}
+.faq-q:focus-visible{outline:3px solid var(--brand-2);outline-offset:-3px;}
+.faq-q .icon{color:var(--accent);font-weight:700;transition:transform .2s ease;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{padding-bottom:1rem;}
+.faq-a p{margin:.2rem 0 0;font-size:.92rem;}
+/* engagement bar */
+.engage{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem;}
+.btn-sm{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.42rem .8rem;
+  font-size:.85rem;color:var(--ink-2);cursor:pointer;transition:all .15s ease;
+}
+.btn-sm:hover{border-color:var(--brand-2);color:var(--brand-deep);}
+.btn-sm:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;}
+.btn-sm.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.btn-sm.liked{background:#fde9d6;border-color:var(--accent);color:#a35a16;}
+/* author */
+.author-row{display:flex;gap:1rem;align-items:center;}
+.avatar{
+  width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--accent),#e0a066);
+  color:#fff;display:grid;place-items:center;font-weight:700;flex:0 0 auto;
+}
+/* modal & toast */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,38,50,.55);display:none;place-items:center;z-index:100;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin-bottom:.6rem;}
+.modal p{font-size:.93rem;}
+.modal-close{
+  margin-top:.9rem;border:none;background:var(--brand);color:#fff;border-radius:9px;
+  padding:.5rem 1rem;font-size:.9rem;cursor:pointer;
+}
+.modal-close:hover{background:var(--brand-deep);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:120;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(20,58,77,.3);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .2s ease;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px);}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+/* footer */
+.site-footer{background:var(--brand-deep);color:#c4d8e2;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.site-footer p,.site-footer li{font-size:.88rem;color:#a9c4d1;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;}
+.site-footer a{color:#cfe2ea;}
+.site-footer a:hover{color:#fff;}
+.copyright{border-top:1px solid rgba(255,255,255,.14);padding-top:1rem;font-size:.82rem;color:#93b1c0;text-align:center;}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:.6rem 0;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:0;padding:0 5%;}
+  .main-nav a{padding:.7rem .6rem;border-radius:8px;}
+  .header-inner{position:relative;}
+  .hero{padding:2.2rem 0 2.6rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.2rem 0;}
+  .hero-stats{gap:1.2rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="金丝阁验证lfqm信息论坛首页">
+      <span class="brand-mark" aria-hidden="true">金丝</span>
+      <span>金丝阁 · 信息论坛</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">论坛简介</a></li>
+        <li><a href="#verify">验证要点</a></li>
+        <li><a href="#topics">精选话题</a></li>
+        <li><a href="#insight">资讯解析</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">参与交流</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="hero-title">金丝阁验证lfqm信息论坛</h1>
+        <p class="lead">一个围绕信息核验与经验交流而组织的中文社区。我们把来源、时间、交叉印证与讨论记录放在同一张桌面上，让每一条信息在被采信之前都经过更充分的比照与追问。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">浏览精选话题</a>
+          <a class="btn btn-ghost" href="#verify">查看验证要点</a>
+        </div>
+        <div class="hero-stats">
+          <div><span class="num" data-count="18">18</span><span class="lab">个持续更新的讨论板块</span></div>
+          <div><span class="num" data-count="7">7</span><span class="lab">道信息核验流程</span></div>
+          <div><span class="num" data-count="42">42</span><span class="lab">条本周整理的交流记录</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日论坛速览">
+        <h2>今日速览 · 信息论坛</h2>
+        <ul>
+          <li>多位成员补充了同一话题下的公开来源，讨论脉络更清晰</li>
+          <li>「验证要点」板块更新了交叉比对的记录模板</li>
+          <li>新加入的交流者从往期专题开始熟悉论坛节奏</li>
+          <li>问答区新增关于信息时效与出处标注的讨论</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">论坛简介</span>
+        <h2 id="about-title">把“验证”做成一种可被复用的交流习惯</h2>
+        <p>金丝阁验证lfqm信息论坛并非单一的资讯页面，而是一套围绕信息核验展开的讨论组织方式。论坛以板块承载话题，以记录承载过程，以回应承载判断，鼓励成员在给出结论之前先说明依据。我们相信，信息的价值不仅在于快，更在于能被追溯、被复述、被校正。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">组织方式</span>
+          <h3>板块化的话题结构</h3>
+          <p>论坛将内容拆分为验证要点、来源梳理、讨论记录与延伸阅读等板块，成员可以按需进入，也能沿着一条线索完整回看讨论如何推进。</p>
+        </article>
+        <article class="card">
+          <span class="tag">交流原则</span>
+          <h3>先给依据再作判断</h3>
+          <p>在信息论坛中，我们更看重“依据是什么、何时出现、还有谁提到过”。这样的表达习惯让对话更克制，也让后来者更容易接续前人的整理。</p>
+        </article>
+        <article class="card">
+          <span class="tag">内容沉淀</span>
+          <h3>让讨论留下可读的痕迹</h3>
+          <p>每条被认真回复的帖子都会沉淀为条目的一部分。金丝阁把零散经验整理成目录，方便初次接触者从清晰的位置开始了解全貌。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="verify" class="alt-bg" aria-labelledby="verify-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">验证要点</span>
+        <h2 id="verify-title">信息核验的七个基本步骤</h2>
+        <p>验证不是一次性动作，而是一条可以重复执行的流程。论坛把常见做法整理为七个步骤，供成员在整理条目时逐项对照，并在讨论中注明自己走到哪一步。</p>
+      </div>
+      <div class="grid grid-2">
+        <ul class="feature-list">
+          <li><span class="dot" aria-hidden="true"></span><div><b>一、确认来源</b>：先看清信息最先从哪里出现，是个人记录、公开公告还是二次转述，来源类型会直接影响后续判断。</div></li>
+          <li><span class="dot" aria-hidden="true"></span><div><b>二、标注时间</b>：信息的时间戳往往比内容本身更关键，过期的描述即使准确，也可能不再适用于当下语境。</div></li>
+          <li><span class="dot" aria-hidden="true"></span><div><b>三、交叉比对</b>：至少寻找两个彼此独立的出处，观察它们在细节上是否一致，差异处往往正是需要讨论的地方。</div></li>
+          <li><span class="dot" aria-hidden="true"></span><div><b>四、核对表述</b>：留意原文中模糊的措辞，例如“据称”“大概”“有可能”，这些词提示信息仍停留在推测阶段。</div></li>
+        </ul>
+        <ul class="feature-list">
+          <li><span class="dot" aria-hidden="true"></span><div><b>五、区分事实与评论</b>：把可被观察的记录与个人解读分开书写，讨论才不会在观点层面反复打转。</div></li>
+          <li><span class="dot" aria-hidden="true"></span><div><b>六、保留原始记录</b>：截图、链接与上下文都应保留，方便其他成员复核，也方便日后回溯。</div></li>
+          <li><span class="dot" aria-hidden="true"></span><div><b>七、记录不确定性</b>：无法确认的部分就明确写成“待补充”，比给出看似确定的答案更有价值。</div></li>
+          <li><span class="dot" aria-hidden="true"></span><div><b>八、定期回看</b>：把旧条目重新读一遍，补充新的出处，让信息论坛的积累真正随时间变得可靠。</div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topics-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">精选话题</span>
+        <h2 id="topics-title">正在被讨论的交流条目</h2>
+        <p>以下条目来自论坛近期的整理与交流，可按主题标签筛选或直接搜索。每一条都尽量附上依据来源与讨论时间，方便你快速进入上下文。</p>
+      </div>
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="topicSearch" class="sr-only" style="position:absolute;left:-9999px;">搜索话题</label>
+          <input type="search" id="topicSearch" placeholder="搜索话题关键词，如：来源、时效、记录" aria-label="搜索话题">
+        </div>
+        <div class="chips" id="topicChips" role="group" aria-label="话题标签筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="来源">来源</button>
+          <button class="chip" data-filter="时效">时效</button>
+          <button class="chip" data-filter="记录">记录</button>
+          <button class="chip" data-filter="交流">交流</button>
+        </div>
+      </div>
+      <div class="grid grid-3" id="topicGrid">
+        <article class="card topic-card" data-tags="来源 记录">
+          <span class="tag">来源梳理</span>
+          <h3>同一条信息为何出现两个版本</h3>
+          <p>讨论从两个时间点不同的转述开始，成员把原始记录与后续改写并列，发现差异主要来自表述简化。帖子保留了完整的比对过程，适合作为交叉比对的参考示例。</p>
+          <p class="meta">标签：来源 · 记录　|　讨论更新于 12 月 1 日</p>
+        </article>
+        <article class="card topic-card" data-tags="时效 交流">
+          <span class="tag">时效讨论</span>
+          <h3>时间戳缺失时如何标注</h3>
+          <p>当一条记录没有明确时间，论坛建议在条目中写明“时间待考”，并在正文里说明推测依据。多位成员补充了各自的做法，形成一份可复用的标注约定。</p>
+          <p class="meta">标签：时效 · 交流　|　讨论更新于 11 月 29 日</p>
+        </article>
+        <article class="card topic-card" data-tags="记录 交流">
+          <span class="tag">记录模板</span>
+          <h3>整理条目时该写哪些字段</h3>
+          <p>帖子给出一个轻量模板：来源、时间、比对情况、尚存疑问与参考链接。模板强调简洁，避免为了格式完整而填入未经确认的内容。</p>
+          <p class="meta">标签：记录 · 交流　|　讨论更新于 11 月 27 日</p>
+        </article>
+        <article class="card topic-card" data-tags="来源 时效">
+          <span class="tag">交叉核验</span>
+          <h3>两个独立出处的判定尺度</h3>
+          <p>什么样的两个出处才算独立？讨论从转引与原创的区别切入，逐步厘清“同源二次转述”为何不应被视作相互印证。</p>
+          <p class="meta">标签：来源 · 时效　|　讨论更新于 11 月 24 日</p>
+        </article>
+        <article class="card topic-card" data-tags="交流 记录">
+          <span class="tag">交流礼仪</span>
+          <h3>如何温和地指出他人依据不足</h3>
+          <p>信息论坛的讨论常常涉及纠偏。帖子里整理了若干表达方式，重点是把问题落在“依据是否充分”，而不是落在提出者本人。</p>
+          <p class="meta">标签：交流 · 记录　|　讨论更新于 11 月 21 日</p>
+        </article>
+        <article class="card topic-card" data-tags="来源">
+          <span class="tag">出处追踪</span>
+          <h3>链接失效后如何保留可读记录</h3>
+          <p>当原始页面无法访问，讨论建议同时保留标题、访问时间与关键段落摘录，并提醒成员不要把摘录当作全文，以免产生新的误读。</p>
+          <p class="meta">标签：来源 · 记录　|　讨论更新于 11 月 18 日</p>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的话题，可尝试更换关键词或选择“全部”。</p>
+    </div>
+  </section>
+
+  <section id="insight" class="alt-bg" aria-labelledby="insight-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">资讯解析</span>
+        <h2 id="insight-title">从讨论中读出的几个趋势</h2>
+        <p>把近期论坛条目放在一起看，会发现交流的重点正在从“有没有这条信息”转向“这条信息是怎么被确认的”。以下三点观察来自素材整理，供你带着自己的判断继续阅读。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="figure-img">
+          <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1200&q=70" alt="书桌上摊开的笔记与文件，象征信息论坛中的来源梳理与验证记录" loading="lazy" width="1200" height="750">
+        </div>
+        <div>
+          <article class="card" style="margin-bottom:1rem;">
+            <h3>过程比结论更容易达成共识</h3>
+            <p>当帖子把推断步骤写出来，讨论往往更聚焦。即使成员对结论仍有分歧，也能同意“下一步该补哪一类材料”，这让信息论坛的对话更有延续性。</p>
+          </article>
+          <article class="card" style="margin-bottom:1rem;">
+            <h3>标注不确定性反而提升可信度</h3>
+            <p>愿意写明“此处尚不确定”的条目，获得的有效回复更多。读者更愿意参与补充，而不是在含糊表述上反复质疑。</p>
+          </article>
+          <article class="card">
+            <h3>条目化积累带来复利效应</h3>
+            <p>零散讨论一旦被整理成条目，就能被反复引用。新成员沿着条目回溯，能更快理解金丝阁验证lfqm信息论坛的表达习惯与讨论边界。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">成员声音</span>
+        <h2 id="voices-title">交流者的经验与习惯</h2>
+        <p>不同成员在论坛里形成了各自的整理方式，这些经验被分享出来后，又成为其他人可以参考的路径。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card" data-comment-card>
+          <div class="author-row">
+            <span class="avatar" aria-hidden="true">林</span>
+            <div><h3 style="margin:0;">林先生 · 记录整理者</h3><p class="meta" style="margin:0;">参与讨论约两年</p></div>
+          </div>
+          <p style="margin-top:.8rem;">“我把每条信息的来源和时间写在最前面，后面才写自己的看法。这样回看时不会把当时的推测误当成事实。”</p>
+          <div class="engage">
+            <button class="btn-sm" data-like>有用 <span data-like-num>16</span></button>
+            <button class="btn-sm" data-fav>收藏</button>
+            <button class="btn-sm" data-comment-toggle>展开评论</button>
+            <button class="btn-sm" data-author>作者信息</button>
+          </div>
+          <div class="faq-a" data-comment-body><p>补充：记录时我会同时留存页面标题与访问时间，链接失效后仍能说明当时看到的是什么。</p></div>
+        </article>
+        <article class="card" data-comment-card>
+          <div class="author-row">
+            <span class="avatar" aria-hidden="true">周</span>
+            <div><h3 style="margin:0;">周女士 · 交叉比对爱好者</h3><p class="meta" style="margin:0;">参与讨论约一年</p></div>
+          </div>
+          <p style="margin-top:.8rem;">“看到两种说法时，我先不急着选边，而是把两边的出处都列出来，常常会发现它们其实来自同一份原始材料。”</p>
+          <div class="engage">
+            <button class="btn-sm" data-like>有用 <span data-like-num>23</span></button>
+            <button class="btn-sm" data-fav>收藏</button>
+            <button class="btn-sm" data-comment-toggle>展开评论</button>
+            <button class="btn-sm" data-author>作者信息</button>
+          </div>
+          <div class="faq-a" data-comment-body><p>补充：独立出处不等于数量多，要确认它们不是彼此转引，否则所谓的“多方印证”其实只有一方。</p></div>
+        </article>
+        <article class="card" data-comment-card>
+          <div class="author-row">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <div><h3 style="margin:0;">陈同学 · 新加入的交流者</h3><p class="meta" style="margin:0;">参与讨论约三个月</p></div>
+          </div>
+          <p style="margin-top:.8rem;">“我先从常见问答读起，知道论坛怎么讨论之后再发帖，收到的回复具体了很多，也更愿意继续参与。”</p>
+          <div class="engage">
+            <button class="btn-sm" data-like>有用 <span data-like-num>9</span></button>
+            <button class="btn-sm" data-fav>收藏</button>
+            <button class="btn-sm" data-comment-toggle>展开评论</button>
+            <button class="btn-sm" data-author>作者信息</button>
+          </div>
+          <div class="faq-a" data-comment-body><p>补充：新手提问时附上自己已经查过的内容，回复会快很多，也更少被反问“你从哪里看到的”。</p></div>
+        </article>
+      </div>
+      <div style="margin-top:1.2rem;">
+        <button class="btn-sm" id="copyBtn">复制本页链接</button>
+        <button class="btn-sm" id="shareBtn">分享给朋友</button>
+        <button class="btn-sm" id="reportBtn">内容反馈</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faq-title">关于验证与交流的疑问</h2>
+        <p>以下问题来自论坛成员的高频提问，回答尽量简短具体，方便快速定位到你关心的部分。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">金丝阁验证lfqm信息论坛主要讨论什么？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>论坛围绕信息核验与交流经验展开，内容涵盖来源梳理、时间标注、交叉比对、记录模板与讨论礼仪等方向，适合希望把信息整理得更清晰的人参与。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">初次参与应该从哪里开始？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议先阅读“验证要点”了解论坛的整理习惯，再从“精选话题”中挑选感兴趣的一条，看看完整讨论如何推进，熟悉后再发布自己的条目。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么强调保留原始记录？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>原始记录是复核的基础。当链接失效或转述走样时，保留下来的标题、访问时间与关键段落能帮助其他人判断信息是否被准确引用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">遇到分歧较大的讨论如何处理？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>把分歧拆回可核对的部分：哪些是出处不同，哪些是时间不同，哪些只是解读不同。多数时候，明确分歧类型比争论结论更有帮助。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">论坛条目会定期更新吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会。成员在回看旧条目时补充新的出处或更正表述，条目随之更新。我们鼓励在回看中标注修改时间，让变化本身也留下记录。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">参与交流</span>
+        <h2 id="join-title">带着依据，加入下一轮讨论</h2>
+        <p>无论你是记录整理者、交叉比对爱好者，还是刚刚接触信息核验的新成员，都可以从“说清来源”开始。论坛更欢迎具体、可复核的补充，而不是立场鲜明的结论。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">投稿入口</span>
+          <h3>提交一条整理好的条目</h3>
+          <p>把来源、时间、比对情况与待补充项写清楚，提交后会被放入待整理的条目列表，供其他成员补充与讨论。</p>
+          <button class="btn-sm" data-open-modal="投稿入口">了解投稿方式</button>
+        </article>
+        <article class="card">
+          <span class="tag">加入讨论</span>
+          <h3>从一条具体记录开始</h3>
+          <p>不必等准备好完整观点再发言。补充一个出处、指出一处时间差异，都是让讨论向前推进的有效方式。</p>
+          <button class="btn-sm" data-open-modal="加入讨论">查看参与说明</button>
+        </article>
+        <article class="card">
+          <span class="tag">阅读路径</span>
+          <h3>沿目录读懂论坛的表达方式</h3>
+          <p>从验证要点到精选话题，再到常见问答，这条路径能帮助你在较短时间内理解信息论坛的组织逻辑与讨论习惯。</p>
+          <a class="btn-sm" href="#verify">从验证要点开始</a>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>金丝阁验证lfqm信息论坛</h3>
+        <p>聚焦信息核验与交流经验的中文社区。我们把来源、时间与交叉比对整理成可阅读的条目，方便每一位交流者沿着清晰的路径参与讨论。</p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#about">论坛简介</a></li>
+          <li><a href="#verify">验证要点</a></li>
+          <li><a href="#topics">精选话题</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#voices">成员声音</a></li>
+          <li><a href="#insight">资讯解析</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 金丝阁验证lfqm信息论坛 · 内容仅供交流与信息整理参考</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <button class="modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "金丝阁验证lfqm信息论坛",
+  "url": "https://www.jinsige-lfqm.example/",
+  "description": "聚焦信息核验与交流经验分享的中文社区，提供资讯聚合、验证要点梳理与讨论板块。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "金丝阁"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.jinsige-lfqm.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '菜单 ✕' : '菜单 ☰';
+    });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        if(window.innerWidth <= 768){
+          mainNav.classList.remove('open');
+          navToggle.setAttribute('aria-expanded','false');
+          navToggle.textContent = '菜单 ☰';
+        }
+      });
+    });
+  }
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 弹窗
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    mask.classList.add('show');
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  modalClose.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.querySelectorAll('[data-open-modal]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var name = btn.getAttribute('data-open-modal');
+      if(name === '投稿入口'){
+        openModal('投稿入口', '请以“来源、时间、比对情况、待补充项”四段结构整理条目，提交后进入待整理列表，由其他成员补充与讨论。');
+      }else{
+        openModal('加入讨论', '建议先从一条具体记录开始：补充一个出处或指出一处时间差异。请在表达时区分可观察记录与个人判断。');
+      }
+    });
+  });
+
+  // 话题搜索 + 标签筛选
+  var searchInput = document.getElementById('topicSearch');
+  var chips = document.querySelectorAll('#topicChips .chip');
+  var cards = document.querySelectorAll('.topic-card');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = card.textContent.toLowerCase();
+      var tagOk = currentFilter === 'all' || tags.indexOf(currentFilter) !== -1;
+      var searchOk = !q || text.indexOf(q) !== -1;
+      var show = tagOk && searchOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  if(searchInput){ searchInput.addEventListener('input', applyFilter); }
+
+  // 点赞、收藏、评论展开
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('[data-like-num]');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = Math.max(0, n - 1);
+        showToast('已取消标记有用');
+      }else{
+        btn.classList.add('liked');
+        numEl.textContent = n + 1;
+        showToast('已标记为有用');
+      }
+    });
+  });
+
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.textContent = on ? '已收藏 ✓' : '收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('[data-comment-toggle]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('[data-comment-card]');
+      var body = card.querySelector('[data-comment-body]');
+      if(!body) return;
+      var isOpen = body.style.maxHeight && body.style.maxHeight !== '0px';
+      if(isOpen){
+        body.style.maxHeight = '0px';
+        btn.textContent = '展开评论';
+      }else{
+        body.style.maxHeight = body.scrollHeight + 'px';
+        btn.textContent = '收起评论';
+      }
+    });
+  });
+
+  document.querySelectorAll('[data-author]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('[data-comment-card]');
+      var name = card.querySelector('h3').textContent;
+      openModal('作者信息', name + ' 长期参与信息核验与记录整理话题，主张把来源、时间与比对过程写在结论之前。');
+    });
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){ showToast('链接已复制到剪贴板'); }
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); }catch(e){}
+        document.body.removeChild(ta);
+        done();
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done, fallback);
+      }else{ fallback(); }
+    });
+  }
+
+  // 分享
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var data = { title: document.title, text: '金丝阁验证lfqm信息论坛：信息核验与交流经验分享', url: window.location.href };
+      if(navigator.share){
+        navigator.share(data).then(function(){ showToast('已打开系统分享'); }).catch(function(){});
+      }else{
+        showToast('可复制页面链接后分享给朋友');
+      }
+    });
+  }
+
+  // 内容反馈
+  var reportBtn = document.getElementById('reportBtn');
+  if(reportBtn){
+    reportBtn.addEventListener('click', function(){
+      openModal('内容反馈', '如果你发现条目中的来源、时间或表述存在问题，可在讨论区标注具体位置并附上补充材料，我们会据此更新条目。');
+    });
+  }
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
